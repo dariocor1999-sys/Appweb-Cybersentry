@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSentry HR - Sistema de Seguridad</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Estilos personalizados -->
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="fas fa-shield-alt me-2"></i>CyberSentry HR
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html"><i class="fas fa-sign-in-alt me-1"></i> Iniciar Sesión</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="registro.html"><i class="fas fa-user-plus me-1"></i> Registrarse</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="flex-grow-1">
+        <section class="hero-section py-5 bg-light">
+            <div class="container py-5">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h1 class="display-4 fw-bold mb-4">Protege tus datos con <span class="text-primary">CyberSentry HR</span></h1>
+                        <p class="lead mb-4">Sistema integral de seguridad para la gestión de recursos humanos con protección avanzada contra amenazas cibernéticas.</p>
+                        <div class="d-flex gap-3">
+                            <a href="registro.html" class="btn btn-primary btn-lg px-4">
+                                <i class="fas fa-rocket me-2"></i> Comenzar
+                            </a>
+                            <a href="#features" class="btn btn-outline-primary btn-lg px-4">
+                                <i class="fas fa-info-circle me-2"></i> Saber más
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 d-none d-lg-block">
+                        <img src="../images/seguridad2.jpg" alt="Seguridad Informática" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Características -->
+        <section id="features" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Nuestras <span class="text-primary">Características</span></h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <div class="icon-wrapper bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                                    <i class="fas fa-lock fa-2x"></i>
+                                </div>
+                                <h3 class="h5">Autenticación Segura</h3>
+                                <p class="text-muted">Protección con contraseñas robustas y validación de múltiples factores.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <div class="icon-wrapper bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                                    <i class="fas fa-shield-alt fa-2x"></i>
+                                </div>
+                                <h3 class="h5">Protección Contra Amenazas</h3>
+                                <p class="text-muted">Defensa avanzada contra XSS, SQLi y otros ataques comunes.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <div class="icon-wrapper bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                                    <i class="fas fa-chart-line fa-2x"></i>
+                                </div>
+                                <h3 class="h5">Monitorización en Tiempo Real</h3>
+                                <p class="text-muted">Sistema de logs y alertas para actividad sospechosa.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Llamado a la acción -->
+        <section class="py-5 bg-primary text-white">
+            <div class="container text-center py-4">
+                <h2 class="display-5 fw-bold mb-4">¿Listo para comenzar?</h2>
+                <p class="lead mb-4">Regístrate ahora y protege tu organización con nuestras soluciones de seguridad.</p>
+                <a href="registro.html" class="btn btn-light btn-lg px-4">
+                    <i class="fas fa-user-plus me-2"></i> Crear Cuenta Gratis
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="mb-3"><i class="fas fa-shield-alt me-2"></i> CyberSentry HR</h5>
+                    <p class="text-muted">Sistema de seguridad para la protección de datos y recursos humanos.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="login.html" class="text-decoration-none text-muted">Iniciar Sesión</a></li>
+                        <li class="mb-2"><a href="registro.html" class="text-decoration-none text-muted">Registrarse</a></li>
+                        <li><a href="#features" class="text-decoration-none text-muted">Características</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Contacto</h5>
+                    <ul class="list-unstyled text-muted">
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i> info@cybersentry.com</li>
+                        <li><i class="fas fa-phone me-2"></i> +1 (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="text-center text-muted">
+                <small>© 2024 CyberSentry HR. Todos los derechos reservados.</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle con Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
